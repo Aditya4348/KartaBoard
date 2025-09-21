@@ -1,0 +1,5 @@
+{
+  "name": "Manajemen Karang Taruna",
+  "description": "A web application for managing Karang Taruna administration, including member data, activities, finances, and documents. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
